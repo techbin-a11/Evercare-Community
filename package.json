@@ -4,13 +4,18 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+<<<<<<< HEAD
     "build": "next build --webpack",
+=======
+    "build": "next build",
+>>>>>>> a840467093c401327637d3a1e83f666d44901edd
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.2.4",
     "@supabase/supabase-js": "^2.81.1",
+<<<<<<< HEAD
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20.19.43",
     "@types/react": "^19",
@@ -29,5 +34,24 @@
     "eslint": "^9",
     "eslint-config-next": "^16",
     "shadcn": "^3.5.1"
+=======
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "next": "16.0.10",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "tailwind-merge": "^3.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.3",
+    "shadcn": "^3.5.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+>>>>>>> a840467093c401327637d3a1e83f666d44901edd
   }
 }
