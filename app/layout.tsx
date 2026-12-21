@@ -5,11 +5,14 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "EverCare Community Support | NDIS Provider Melbourne & Victoria",
-  description: "Empathetic, nurse-led NDIS disability support in Melbourne. Core supports, capacity building & community access tailored to your goals.",
-  keywords: "NDIS provider Melbourne, NDIS services Victoria, disability support Melbourne, NDIS registered provider",
+  description:
+    "Empathetic, nurse-led NDIS disability support in Melbourne. Core supports, capacity building & community access tailored to your goals.",
+  keywords:
+    "NDIS provider Melbourne, NDIS services Victoria, disability support Melbourne, NDIS registered provider",
   openGraph: {
     title: "EverCare Community Support | NDIS Provider Melbourne & Victoria",
-    description: "Empathetic, nurse-led NDIS disability support in Melbourne. Core supports, capacity building & community access tailored to your goals.",
+    description:
+      "Empathetic, nurse-led NDIS disability support in Melbourne. Core supports, capacity building & community access tailored to your goals.",
     type: "website",
   },
 };
@@ -22,70 +25,80 @@ export default function RootLayout({
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "MedicalBusiness",
-    "name": "EverCare Community Support",
-    "description": "NDIS registered provider in Melbourne and Victoria offering nurse-led disability support services",
-    "url": "https://evercarecommunity.com.au",
-    "logo": "https://evercarecommunity.com.au/images/evercare-logo.png",
-    "image": "https://evercarecommunity.com.au/images/evercare-logo.png",
-    "telephone": "03 7303 7203",
-    "email": "support@evercarecommunity.com.au",
-    "address": {
+    name: "EverCare Community Support",
+    description:
+      "NDIS registered provider in Melbourne and Victoria offering nurse-led disability support services",
+    url: "https://evercarecommunity.com.au",
+    logo: "https://evercarecommunity.com.au/images/evercare-logo.png",
+    image: "https://evercarecommunity.com.au/images/evercare-logo.png",
+    telephone: "03 7303 7203",
+    email: "support@evercarecommunity.com.au",
+    address: {
       "@type": "PostalAddress",
-      "addressLocality": "Melbourne",
-      "addressRegion": "Victoria",
-      "addressCountry": "AU"
+      addressLocality: "Melbourne",
+      addressRegion: "Victoria",
+      addressCountry: "AU",
     },
-    "areaServed": {
+    areaServed: {
       "@type": "State",
-      "name": "Victoria"
+      name: "Victoria",
     },
-    "priceRange": "$$",
-    "openingHours": "Mo-Su 00:00-23:59",
-    "sameAs": [
+    priceRange: "$$",
+    openingHours: "Mo-Su 00:00-23:59",
+    sameAs: [
       "https://www.facebook.com/evercare",
-      "https://www.instagram.com/evercare"
+      "https://www.instagram.com/evercare",
     ],
-    "aggregateRating": {
+    aggregateRating: {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "127"
+      ratingValue: "4.9",
+      reviewCount: "127",
     },
-    "hasOfferCatalog": {
+    hasOfferCatalog: {
       "@type": "OfferCatalog",
-      "name": "NDIS Services",
-      "itemListElement": [
+      name: "NDIS Services",
+      itemListElement: [
         {
           "@type": "Offer",
-          "itemOffered": {
+          itemOffered: {
             "@type": "Service",
-            "name": "Core Supports",
-            "description": "Daily living assistance, household tasks, and community participation"
-          }
+            name: "Core Supports",
+            description:
+              "Daily living assistance, household tasks, and community participation",
+          },
         },
         {
           "@type": "Offer",
-          "itemOffered": {
+          itemOffered: {
             "@type": "Service",
-            "name": "Capacity Building",
-            "description": "Skill development, support coordination, and health wellbeing support"
-          }
-        }
-      ]
-    }
+            name: "Capacity Building",
+            description:
+              "Skill development, support coordination, and health wellbeing support",
+          },
+        },
+      ],
+    },
   };
 
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;600;700&display=swap"
+          rel="stylesheet"
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
       </head>
-      <body>
+      <body suppressHydrationWarning>
         <Navigation />
         <main className="pt-32 md:pt-36">{children}</main>
         <Footer />
