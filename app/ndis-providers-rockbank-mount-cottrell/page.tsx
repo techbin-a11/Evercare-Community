@@ -8,19 +8,19 @@ export const metadata: Metadata = {
     "Searching for NDIS registered providers in Rockbank or Mount Cottrell? EverCare offers personalised disability support, nursing care and daily living assistance. Contact us today!",
 };
 
-const img = (id: string, w = 800) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+// Image file names match the service titles
+const IMG = "/images/ndis-providers-rockbank-mount-cottrell";
 
 const services = [
-  { title: "NDIS Personal Care Services in Rockbank - Mount Cottrell", image: "1576765608535-5f04d1e3f289",
+  { title: "NDIS Personal Care Services in Rockbank - Mount Cottrell",
     text: "We provide various personal care services which help you to manage your daily activities and make your life more comfortable, dignified, and independent. Under our personal care service, you will get a trained support worker who will be supervised by a registered nurse for every kind of daily routine." },
-  { title: "NDIS Home Care and House Cleaning Services in Rockbank - Mount Cottrell", image: "1581578731548-c64695cc6952",
+  { title: "NDIS Home Care and House Cleaning Services in Rockbank - Mount Cottrell",
     text: "If you're looking for an everyday home task like tidying, laundry, cleaning, meal preparation, and other basic home routines, we will help you to get NDIS house cleaning services across Melbourne. We provide home care and house services according to your plan and support needs." },
-  { title: "Community Nursing Care NDIS in Rockbank - Mount Cottrell", image: "1576091160399-112ba8d25d1d",
+  { title: "Community Nursing Care NDIS in Rockbank - Mount Cottrell",
     text: "When clinical care is needed at home, we provide community nursing care in Rockbank - Mount Cottrell. We have a team of experience and registered nurses who make sure to provide a disability support with professional clinical care, assessing needs, planning, care, and guide you through every stage." },
-  { title: "NDIS Capacity Building Service in Rockbank - Mount Cottrell", image: "1573497620053-ea5300f94f21",
+  { title: "NDIS Capacity Building Service in Rockbank - Mount Cottrell",
     text: "When an NDIS participant needs capacity building services, we will help you to get appropriate services like skill development, therapy support, physio training, practical confidence, and many more. Our capacity building services are built on one skill at a time. Which capacity-building service you will get totally depends on your NDIS plan as well as your needs." },
-  { title: "NDIS Support Coordination in Rockbank - Mount Cottrell", image: "1521791136064-7986c2920216",
+  { title: "NDIS Support Coordination in Rockbank - Mount Cottrell",
     text: "Our NDIS support coordination services help you to understand your NDIS plan and help you to arrange the funding accordingly. NDIS plan should support you, not make you confused. That is why our support coordinator helps you to explore service options and walk through changes in your circumstances." },
 ];
 
@@ -72,7 +72,7 @@ export default function RockbankMountCottrellPage() {
             </div>
           </div>
           <div className="ms-arch">
-            <img src={img("1559839734-2b71ea197ec2", 900)} alt="Registered nurse ready to support NDIS participants" />
+            <img src={`${IMG}/NDIS Providers in Rockbank Mount Cottrell - EverCare.webp`} alt="Registered nurse ready to support NDIS participants" />
           </div>
         </div>
       </section>
@@ -92,7 +92,7 @@ export default function RockbankMountCottrellPage() {
           <p style={center}>Evercare Community Support provides comprehensive NDIS disability support in Rockbank - Mount Cottrell. We understand the needs of every NDIS plan and provide the support accordingly.</p>
           {services.map((s) => (
             <article className="ms-service" key={s.title}>
-              <img src={img(s.image)} alt={s.title} loading="lazy" />
+              <img src={`${IMG}/${s.title}.webp`} alt={s.title} loading="lazy" />
               <div><h3>{s.title}</h3><p>{s.text}</p></div>
             </article>
           ))}
@@ -102,7 +102,7 @@ export default function RockbankMountCottrellPage() {
       <section className="ms-section">
         <div className="ms-wrap">
           <h2 style={center}>How to Choose an NDIS Provider in Rockbank - Mount Cottrell</h2>
-          <p style={center} >One of the best NDIS providers in Rockbank - Mount Cottrell or across Melbourne is the one who understands your goals, communicates clearly and delivers the support you need. When you compare different types of NDIS providers in your area, make sure to consider.</p>
+          <p style={center}>One of the best NDIS providers in Rockbank - Mount Cottrell or across Melbourne is the one who understands your goals, communicates clearly and delivers the support you need. When you compare different types of NDIS providers in your area, make sure to consider.</p>
           <div className="ms-panel">
             <ul>{choose.map((c) => <li key={c}>{c}</li>)}</ul>
           </div>
