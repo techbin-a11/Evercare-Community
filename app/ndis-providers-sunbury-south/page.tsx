@@ -8,21 +8,21 @@ export const metadata: Metadata = {
     "Searching for NDIS registered providers in Sunbury South? EverCare offers personalised disability support, nurse-led care, daily living assistance and community participation. Contact us today!",
 };
 
-const img = (id: string, w = 800) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+// Image file names match the service titles
+const IMG = "/images/ndis-providers-melton-south";
 
 const services = [
-  { title: "NDIS Personal Care Services in Sunbury South", image: "1576765608535-5f04d1e3f289",
+  { title: "NDIS Personal Care Services in Sunbury South",
     text: "Our personal care core support includes assistance with daily activities and personal care to maintain a healthy routine. Our support worker will help you with showering, dressing, grooming, toileting, mobility and much more. Our support is completely planned around your preferences, needs and your goals. We discuss what type of support you need and how it may fit with your NDIS plan during the consultation." },
-  { title: "NDIS Home Care and Home Cleaning Services in Sunbury South", image: "1581578731548-c64695cc6952",
+  { title: "NDIS Home Care and Home Cleaning Services in Sunbury South",
     text: "Manage household tasks with your NDIS plan. Our home care support includes assistance with household tasks like cleaning, laundry, tidying, as well as meal preparation, basic routines and much more. Service availability and the support we provide in Sunbury South totally depend upon your needs, your plans and the agreed service management. However, you will get a trained worker who has years of experience with us." },
-  { title: "Social and Community Activity Support in Sunbury South", image: "1529156069898-49953e39b3ac",
+  { title: "Social and Community Activity Support in Sunbury South",
     text: "If you want to take part in social, recreation or community activities, you can opt for community access support with us. We provide community support to help NDIS participants engage with activities and enjoy events. It will be led by our registered nurses who plan disability support with professional clinical care. The entire planned activities revolve around your interest and support fit in your plan." },
-  { title: "NDIS Capacity Building in Sunbury South", image: "1573497620053-ea5300f94f21",
+  { title: "NDIS Capacity Building in Sunbury South",
     text: "Our capacity building support helps NDIS participants to build their skill and work towards long-term goals. NDIS capacity building program is focussed on skill development, therapy support, physio training, practical confidence, and many more according to your NDIS plan. During the consultation, we will talk about your goal, check what support may be suitable and discuss how progress can be reviewed." },
-  { title: "NDIS Support Coordination in Sunbury South", image: "1521791136064-7986c2920216",
+  { title: "NDIS Support Coordination in Sunbury South",
     text: "If you are looking for NDIS support coordination, you can contact us to clear up your confusion and ask about current availability and the type of support we can provide. Having an NDIS plan is easy, but how to use it and how it works might be confusing. We will help NDIS participants understand the services in their plan for a smooth lifestyle." },
-  { title: "Community Nursing Care NDIS in Sunbury South", image: "1576091160399-112ba8d25d1d",
+  { title: "Community Nursing Care NDIS in Sunbury South",
     text: "At Evercare, we provide nurse-led NDIS services only. We have a team of registered nurses who have disability care experience. Our team of workers will plan disability support with professional clinical care - assess needs, plan care and guide you through every stage according to your health." },
 ];
 
@@ -65,7 +65,7 @@ export default function SunburySouthPage() {
             </div>
           </div>
           <div className="ms-arch">
-            <img src={img("1559839734-2b71ea197ec2", 900)} alt="Registered nurse ready to support NDIS participants" />
+            <img src={`${IMG}/NDIS Providers in Sunbury South - EverCare.webp`} alt="Registered nurse ready to support NDIS participants" />
           </div>
         </div>
       </section>
@@ -86,7 +86,7 @@ export default function SunburySouthPage() {
           <p style={center}>As a registered NDIS service provider in Sunbury South, we provide all the possible NDIS services that are covered in your NDIS plan.</p>
           {services.map((s) => (
             <article className="ms-service" key={s.title}>
-              <img src={img(s.image)} alt={s.title} loading="lazy" />
+              <img src={`${IMG}/${s.title}.webp`} alt={s.title} loading="lazy" />
               <div><h3>{s.title}</h3><p>{s.text}</p></div>
             </article>
           ))}

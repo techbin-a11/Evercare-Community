@@ -1,0 +1,140 @@
+.melton-south-page {
+  --purple: #50439f;
+  --blue: #0e6389;
+  --teal: #0f897d;
+  --ink: #1f2937;
+  --muted: #4b5563;
+  --tint: #f3f8f8;
+  background: #fff;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 26px;
+}
+.melton-south-page * { box-sizing: border-box; }
+.melton-south-page h1,
+.melton-south-page h2,
+.melton-south-page h3 { margin: 0 0 16px; color: var(--ink); font-weight: 700; }
+.melton-south-page h1 { font-size: 44px; line-height: 54px; color: #fff; }
+.melton-south-page h2 { font-size: 30px; line-height: 40px; }
+.melton-south-page h3 { font-size: 20px; line-height: 28px; }
+.melton-south-page p { margin: 0 0 16px; }
+.melton-south-page img { display: block; width: 100%; object-fit: cover; }
+
+.melton-south-page .ms-wrap { max-width: 1152px; margin: 0 auto; padding: 0 32px; }
+.melton-south-page .ms-section { padding: 50px 0; }
+.melton-south-page .ms-split { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 64px; align-items: center; }
+.melton-south-page .ms-lead {  margin-bottom: 40px; }
+.melton-south-page .ms-tint { background: var(--tint); }
+
+/* Hero */
+.melton-south-page .ms-hero { padding: 72px 0; color: #fff; background: linear-gradient(115deg, var(--purple), var(--blue) 55%, var(--teal)); }
+.melton-south-page .ms-arch { position: relative; }
+.melton-south-page .ms-arch img { height: 500px; border-radius: 260px 260px 24px 24px; border: 8px solid rgba(255,255,255,0.25); background: var(--teal); }
+.melton-south-page .ms-arch span { position: absolute; left: -24px; bottom: 32px; padding: 12px 24px; border-radius: 40px; background: #fff; color: var(--blue); font-weight: 700; }
+
+.melton-south-page .ms-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 32px; }
+.melton-south-page .ms-btn { padding: 14px 24px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.melton-south-page .ms-btn-primary { background: var(--purple); color: #fff; border: 1px solid rgba(255,255,255,0.5); }
+.melton-south-page .ms-btn-light { background: #fff; color: var(--blue); }
+.melton-south-page a:focus-visible,
+.melton-south-page summary:focus-visible { outline: 3px solid #f5b942; outline-offset: 3px; }
+
+.melton-south-page .ms-panel { padding: 32px; border-radius: 16px; background: var(--tint); border-top: 6px solid var(--teal); }
+.melton-south-page .ms-panel ul { margin: 0; padding-left: 20px; list-style: disc; }
+.melton-south-page .ms-panel li { margin-bottom: 8px; }
+
+/* Services: alternating image and text */
+.melton-south-page .ms-service { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; margin-bottom: 48px; text-align: left; margin-top:35px; }
+.melton-south-page .ms-service img { height: 300px; border-radius: 120px 16px 16px 16px; background: linear-gradient(135deg, var(--blue), var(--teal)); }
+.melton-south-page .ms-service:nth-of-type(even) img { order: 2; border-radius: 16px 120px 16px 16px; }
+.melton-south-page .ms-service h3 { font-size: 24px; line-height: 32px; color: var(--blue); }
+
+.melton-south-page .ms-reasons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 32px; margin-top: 40px; }
+.melton-south-page .ms-reasons > div { padding-top: 20px; border-top: 3px solid var(--purple); }
+.melton-south-page .ms-reasons > div:nth-child(3n+2) { border-color: var(--blue); }
+.melton-south-page .ms-reasons > div:nth-child(3n) { border-color: var(--teal); }
+
+.melton-south-page .ms-dark { background: linear-gradient(120deg, var(--blue), var(--teal)); color: #fff; }
+.melton-south-page .ms-dark h2,
+.melton-south-page .ms-dark a { color: #fff; }
+.melton-south-page .ms-areas { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 32px; padding: 0; list-style: none; }
+.melton-south-page .ms-areas li { padding: 10px 20px; border: 1px solid rgba(255,255,255,0.5); border-radius: 40px; }
+
+.melton-south-page .ms-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin: 45px 0 0; padding: 0; list-style: none; counter-reset: step; }
+.melton-south-page .ms-steps li { counter-increment: step; }
+.melton-south-page .ms-steps li::before { content: counter(step); display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; margin-bottom: 20px; border-radius: 50%; background: var(--teal); color: #fff; font-weight: 700; }
+
+.melton-south-page .ms-faq { max-width: 864px; }
+.melton-south-page details { margin-bottom: 12px; padding: 18px 24px; background: #fff; border: 1px solid #dbe7e7; border-radius: 12px; }
+.melton-south-page summary { cursor: pointer; color: var(--ink); font-weight: 700; }
+.melton-south-page details p { margin: 12px 0 0; }
+
+.melton-south-page .ms-cta { text-align: center; color: #fff; background: linear-gradient(90deg, var(--purple), var(--teal)); }
+.melton-south-page .ms-cta h2 { color: #fff; }
+.melton-south-page .ms-cta .ms-actions { justify-content: center; }
+
+@media (max-width: 900px) {
+  .melton-south-page .ms-split,
+  .melton-south-page .ms-service { grid-template-columns: 1fr; gap: 32px; }
+  .melton-south-page .ms-service:nth-of-type(even) img { order: 0; }
+  .melton-south-page .ms-reasons,
+  .melton-south-page .ms-steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .melton-south-page .ms-wrap { padding: 0 20px; }
+  .melton-south-page .ms-section { padding: 56px 0; }
+  .melton-south-page h1 { font-size: 30px; line-height: 40px; }
+  .melton-south-page h2 { font-size: 24px; line-height: 32px; }
+  .melton-south-page .ms-arch img { height: 380px; }
+  .melton-south-page .ms-arch span { left: 16px; }
+}
+
+/* ===== Readable text + premium theme ===== */
+.melton-south-page { --deep: #2f2670; --shadow: 0 18px 40px rgba(14, 99, 137, 0.12); }
+
+/* Text takes its section's colour, so it stays white on dark backgrounds */
+.melton-south-page p,
+.melton-south-page li { color: inherit; }
+
+.melton-south-page .ms-hero { padding: 88px 0; color: #fff; background: radial-gradient(circle at 85% 10%, rgba(15,137,125,0.9), transparent 45%), linear-gradient(120deg, var(--deep), var(--purple) 40%, var(--blue)); }
+.melton-south-page .ms-hero p { font-size: 18px; line-height: 30px; }
+.melton-south-page .ms-arch img { border-color: rgba(255,255,255,0.35); box-shadow: 0 30px 60px rgba(0,0,0,0.3); }
+.melton-south-page .ms-arch span { box-shadow: var(--shadow); }
+
+.melton-south-page .ms-btn { border-radius: 40px; padding: 15px 28px; transition: transform 0.2s, box-shadow 0.2s; }
+.melton-south-page .ms-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 24px rgba(0,0,0,0.22); }
+.melton-south-page .ms-hero .ms-btn-primary { background: var(--teal); border-color: var(--teal); }
+
+.melton-south-page .ms-panel { background: #fff; border: 1px solid #dbe7e7; border-top: 6px solid var(--teal); box-shadow: var(--shadow); }
+.melton-south-page .ms-service { padding: 24px; background: #fff; border-radius: 24px; box-shadow: var(--shadow); margin-bottom: 32px; }
+
+.melton-south-page .ms-reasons { gap: 24px; }
+.melton-south-page .ms-reasons > div { padding: 28px; border-radius: 16px; background: #fff; box-shadow: var(--shadow); border-top-width: 5px; }
+
+.melton-south-page .ms-dark { background: linear-gradient(125deg, var(--deep), var(--blue) 55%, var(--teal)); color: #fff; }
+.melton-south-page .ms-areas li { background: #fff; border-color: #fff; color: var(--blue); font-weight: 700; }
+
+.melton-south-page .ms-faq { max-width: 928px; }
+.melton-south-page .ms-faq h2 { text-align: center; margin-bottom: 32px; }
+.melton-south-page summary { display: flex; justify-content: space-between; gap: 16px; list-style: none; }
+.melton-south-page summary::-webkit-details-marker { display: none; }
+.melton-south-page summary::after { content: "+"; font-size: 24px; line-height: 26px; color: var(--teal); }
+.melton-south-page details[open] summary::after { content: "−"; }
+.melton-south-page details[open] { border-color: var(--teal); box-shadow: var(--shadow); }
+
+.melton-south-page .ms-cta { color: #fff; background: #fff; }
+.melton-south-page .ms-cta .ms-wrap { max-width: 1088px; padding: 56px 32px; border-radius: 32px; background: linear-gradient(110deg, var(--deep), var(--purple) 50%, var(--teal)); box-shadow: var(--shadow); }
+@media (max-width: 600px) {
+  .melton-south-page .ms-cta { padding: 40px 16px; }
+  .melton-south-page .ms-service { padding: 16px; }
+  .melton-south-page .ms-hero { padding:50px 0; }
+  .melton-south-page h1
+  {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  .melton-south-page .ms-btn-light
+  {
+    display: none;
+  }
+}
