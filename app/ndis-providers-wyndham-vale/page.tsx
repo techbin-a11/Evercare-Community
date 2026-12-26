@@ -8,23 +8,23 @@ export const metadata: Metadata = {
     "Access personalised disability support in Wyndham Vale through EverCare. Our team works with NDIS participants to connect their support needs with suitable services and everyday assistance.",
 };
 
-const img = (id: string, w = 800) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+// Image file names match the service titles
+const IMG = "/images/ndis-providers-wyndham-vale";
 
 const services = [
-  { title: "NDIS Personal Care Services in Wyndham Vale", image: "1576765608535-5f04d1e3f289",
+  { title: "NDIS Personal Care Services in Wyndham Vale",
     text: "Our NDIS personal care services help you with everyday routines. Whether you want showering, dressing, grooming, toileting, mobility, etc., our personal care services will be delivered by trained workers and overseen by registered nurses. Just share your NDIS plan details." },
-  { title: "NDIS Home Care Services in Wyndham Vale", image: "1584515933487-779824d29309",
+  { title: "NDIS Home Care Services in Wyndham Vale",
     text: "Living comfortably at home requires reliable help. If you have a NDIS plan, you can opt for our NDIS home care services in Wyndham Vale in which our trained workers help you in day-to-day tasks like laundry, meal preparation, cleaning, and many more. Stay comfortably at home with our services." },
-  { title: "NDIS House Cleaning Services in Wyndham Vale", image: "1581578731548-c64695cc6952",
+  { title: "NDIS House Cleaning Services in Wyndham Vale",
     text: "If you want a clean and safe home for yourself but are unable to do it, you can choose our NDIS house cleaning services if they are included in your plan. Our trained workers and staff can help you with cleaning, laundering, basic home tasks, etc according to your schedule and preference. We work around your routine." },
-  { title: "Community Nursing Care NDIS in Wyndham Vale", image: "1576091160399-112ba8d25d1d",
+  { title: "Community Nursing Care NDIS in Wyndham Vale",
     text: "Our community nursing care in Wyndham Vale is led by registered nurses who provide disability and clinical care to people. Our community nursing care services include assessing needs, planning care, and guiding you through every step." },
-  { title: "NDIS Capacity Building in Wyndham Vale", image: "1573497620053-ea5300f94f21",
+  { title: "NDIS Capacity Building in Wyndham Vale",
     text: "Under NDIS capacity building, we cover skill development, therapy support & training and much more, which helps you to become independent and confident about yourself. It will be led by our nurse-led workers" },
-  { title: "Social and Community NDIS Support Coordination in Wyndham Vale", image: "1521791136064-7986c2920216",
+  { title: "Social and Community NDIS Support Coordination in Wyndham Vale",
     text: "The NDIS plan can be complicated for you. We will make it easy for you with our NDIS support coordination services. We help you to decode your plan, connect you with the right worker and set up your support and prepare for your plan review." },
-  { title: "Social and Community Activity in Wyndham Vale", image: "1529156069898-49953e39b3ac",
+  { title: "Social and Community Activity in Wyndham Vale",
     text: "If you want to attend social activities or community events and are unable to do it alone, you can go with your NDIS plan. We provide social community services where we help you to attend local events and support you along the way. Likewise, you are able to try new things and stay connected with your community." },
 ];
 
@@ -75,7 +75,7 @@ export default function WyndhamValePage() {
             </div>
           </div>
           <div className="ms-arch">
-            <img src={img("1559839734-2b71ea197ec2", 900)} alt="Registered nurse ready to support NDIS participants" />
+            <img src={`${IMG}/NDIS Support Providers in Wyndham Vale.webp`} alt="Registered nurse ready to support NDIS participants" />
           </div>
         </div>
       </section>
@@ -93,10 +93,10 @@ export default function WyndhamValePage() {
       <section className="ms-section ms-tint">
         <div className="ms-wrap">
           <h2 style={center}>NDIS Disability Support Services in Wyndham Vale, We Provide</h2>
-          <p style={center} >At Evercare Community Support, we provide a wide range of NDIS support. However, your NDIS plan and your goals decide what type of support we can deliver to you. Here are the services we can help you with-</p>
+          <p style={center}>At Evercare Community Support, we provide a wide range of NDIS support. However, your NDIS plan and your goals decide what type of support we can deliver to you. Here are the services we can help you with-</p>
           {services.map((s) => (
             <article className="ms-service" key={s.title}>
-              <img src={img(s.image)} alt={s.title} loading="lazy" />
+              <img src={`${IMG}/${s.title}.webp`} alt={s.title} loading="lazy" />
               <div><h3>{s.title}</h3><p>{s.text}</p></div>
             </article>
           ))}
