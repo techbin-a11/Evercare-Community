@@ -8,28 +8,28 @@ export const metadata: Metadata = {
     "Access personalised disability support with Evercare Community Services in Tarneit. Explore NDIS support options, understand available services and find assistance that aligns with your individual needs and goals.",
 };
 
-const img = (id: string, w = 800) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+// Image file names match the service titles
+const IMG = "/images/ndis-providers-tarneit";
 
 const services = [
-  { title: "NDIS Personal Care Service in Tarneit", image: "1576765608535-5f04d1e3f289", text: [
+  { title: "NDIS Personal Care Service in Tarneit", text: [
     "Personal care is crucial in ensuring comfort and dignity, and thus independence. Our NDIS personal care service in Tarneit caters for participants requiring assistance in various aspects of their lives. We primarily help you in the following aspects: bathing and showering, putting on clothes and grooming.",
     "We will help with toileting and continence issues. We will provide assistance with movement and mobility, daily routines and comfort. It is common that sometimes you may think personal assistance may be embarrassing for some participants. We understand that, and for this we try to make sure that your dignity and privacy are respected at all times."] },
-  { title: "NDIS Home Care Services in Tarneit", image: "1584515933487-779824d29309", text: [
+  { title: "NDIS Home Care Services in Tarneit", text: [
     "For a lot of people who need support, it is very difficult to keep their room tidy, organised, and safe. At NDIS home care services in Tarneit, we assist our participants to handle their daily chores without sacrificing their independence. Based on the participant's needs and NDIS plan funding, assistance will include general household cleaning.",
     "We will teach the washing of clothes and organising clothes, vacuuming and mopping. We help with knowledge of cleaning the kitchen and bathrooms, and we will help to organise living areas. Our basic aim is to assist you to maintain a tidy home environment based on your preferences and assistance levels."] },
-  { title: "NDIS House Cleaning Services in Tarneit", image: "1581578731548-c64695cc6952", text: [
+  { title: "NDIS House Cleaning Services in Tarneit", text: [
     "A tidy home will make sure that you get comfort and safety in general. However, disability may make it hard for you to keep up with household cleaning. In such a case, our NDIS house cleaning services in Tarneit are here to help you out. We can help you with Dusting, Floor cleaning, bathroom cleaning, and kitchen and laundry cleaning.",
     "The form and amount of help required will be determined based on your individual situation and your NDIS plan. Our aim is simple, we want to make your everyday home management simpler without you having to compromise your independence and control over your living space."] },
-  { title: "Community Nursing Support NDIS Tarneit", image: "1576091160399-112ba8d25d1d", text: [
+  { title: "Community Nursing Support NDIS Tarneit", text: [
     "There are some participants who have a need for additional specialised healthcare services along with their usual disability support service. Our community support service adopts a nursing approach that includes nursing expertise for provision and coordination of appropriate services.",
     "Nursing services based on your requirements may include health assessments and ongoing assessments. We will provide support in meeting their clinical care needs. We provide medication support where appropriate. Our goal is to provide safe, consistent and person-centred care. We make sure that the clinical services are provided by appropriately qualified professionals as per the requirements."] },
-  { title: "NDIS Capacity Building Services in Tarneit", image: "1573497620053-ea5300f94f21", text: [
+  { title: "NDIS Capacity Building Services in Tarneit", text: [
     "We understand that independence is not only about getting help but it is also learning skills and gaining confidence to perform more aspects of everyday life. Our focus is on the development of daily living skills, development of social and communication skills and more independent participation in the community.",
     "Where therapeutic or specialised training is needed, we will assist participants in connecting to appropriate professionals and related services."] },
-  { title: "NDIS Support Coordination in Tarneit", image: "1521791136064-7986c2920216", text: [
+  { title: "NDIS Support Coordination in Tarneit", text: [
     "In most cases, we have seen that people find it very difficult to understand NDIS plans and service providers. We can help you to understand your NDIS plan and supported services. We help you identify appropriate service providers, and we will work together towards achieving your NDIS goals."] },
-  { title: "Social and Community Participation Support", image: "1529156069898-49953e39b3ac", text: [
+  { title: "Social and Community Participation Support", text: [
     "Our team believes that community involvement is one way to increase confidence, establish connections, and give yourself a chance to discover new things. EverCare Community support can include attendance at community events. We will motivate you to take part in recreational activities and arrange social group and community visits. EverCare will help you establish friendships and social connections."] },
 ];
 
@@ -74,7 +74,7 @@ export default function TarneitPage() {
             </div>
           </div>
           <div className="ms-arch">
-            <img src={img("1559839734-2b71ea197ec2", 900)} alt="Registered nurse ready to support NDIS participants" />
+            <img src={`${IMG}/NDIS Providers in Tarneit for Personalised Disability Support.webp`} alt="Registered nurse ready to support NDIS participants" />
           </div>
         </div>
       </section>
@@ -90,10 +90,10 @@ export default function TarneitPage() {
       <section className="ms-section ms-tint">
         <div className="ms-wrap">
           <h2 style={center}>All Disability Support Services in Tarneit</h2>
-          <p style={center} >At EverCare Community Support, we offer various kinds of NDIS assistance that assist participants both in their homes and communities. Whether or not you get assistance and how much of it is based on your NDIS plan, funding and your eligibility criteria.</p>
+          <p style={center}>At EverCare Community Support, we offer various kinds of NDIS assistance that assist participants both in their homes and communities. Whether or not you get assistance and how much of it is based on your NDIS plan, funding and your eligibility criteria.</p>
           {services.map((s) => (
             <article className="ms-service" key={s.title}>
-              <img src={img(s.image)} alt={s.title} loading="lazy" />
+              <img src={`${IMG}/${s.title}.webp`} alt={s.title} loading="lazy" />
               <div><h3>{s.title}</h3>{s.text.map((t) => <p key={t}>{t}</p>)}</div>
             </article>
           ))}

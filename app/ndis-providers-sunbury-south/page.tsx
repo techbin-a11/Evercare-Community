@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 // Image file names match the service titles
-const IMG = "/images/ndis-providers-melton-south";
+const IMG = "/images/ndis-providers-sunbury-south";
 
 const services = [
   { title: "NDIS Personal Care Services in Sunbury South",

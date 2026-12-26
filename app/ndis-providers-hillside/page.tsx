@@ -55,8 +55,7 @@ export default function HillsidePage() {
       <section className="ms-hero">
         <div className="ms-wrap ms-split">
           <div>
-            <h1>NDIS Providers in Hillside | EverCare Community Support</h1>
-            <h3 style={{ color: "#fff" }}>NDIS Provider in Hillside: Choose Personal Disability Support</h3>
+            <h1>NDIS Provider in Hillside: Choose Personal Disability Support</h1>
             <p>Your NDIS support should work around your goals, routines and choices. Evercare Community Support is an NDIS provider in Hillside that works around your needs and plans. Get nurse-led disability support services in Hillside 24 x 7. From personal care and home support to community nursing, our local team is fully NDIS compliant.</p>
             <div className="ms-actions">
               <Link href="/contact" className="ms-btn ms-btn-primary">Start free consultation</Link>

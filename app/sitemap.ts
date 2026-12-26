@@ -1,75 +1,110 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.evercarecommunity.com.au';
+  const baseUrl = 'https://evercarecommunity.com.au';
 
   return [
     {
       url: baseUrl,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-26'),
       changeFrequency: 'weekly',
       priority: 1,
     },
     {
       url: `${baseUrl}/about`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-26'),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/services`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-26'),
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/services/core-supports`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-26'),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/services/capacity-building`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-26'),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/contact`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-26'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/testimonials`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-26'),
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/privacy`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-26'),
       changeFrequency: 'yearly',
       priority: 0.3,
     },
     {
       url: `${baseUrl}/terms`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-26'),
       changeFrequency: 'yearly',
       priority: 0.3,
     },
     {
       url: `${baseUrl}/compliance`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-26'),
       changeFrequency: 'monthly',
       priority: 0.5,
     },
     {
       url: `${baseUrl}/faq`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-26'),
       changeFrequency: 'monthly',
       priority: 0.6,
     },
+    {
+      url: `${baseUrl}/ndis-providers-melton-south`,
+      lastModified: new Date('2026-12-26'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/ndis-providers-tarneit`,
+      lastModified: new Date('2026-12-26'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/ndis-providers-wyndham-vale`,
+      lastModified: new Date('2026-12-26'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/ndis-providers-rockbank-mount-cottrell`,
+      lastModified: new Date('2026-12-26'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/ndis-providers-hillside`,
+      lastModified: new Date('2026-12-26'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/ndis-providers-sunbury-south`,
+      lastModified: new Date('2026-12-26'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
   ];
 }
-
