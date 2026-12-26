@@ -8,19 +8,19 @@ export const metadata: Metadata = {
     "Looking for NDIS registered providers in Hillside? EverCare offers personalised disability support, nurse-led care, daily living assistance and community participation. Contact us today!",
 };
 
-const img = (id: string, w = 800) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+// Image file names match the service titles
+const IMG = "/images/ndis-providers-hillside";
 
 const services = [
-  { title: "NDIS Personal Care Services in Hillside", image: "1576765608535-5f04d1e3f289",
+  { title: "NDIS Personal Care Services in Hillside",
     text: "We make your daily routines like showering, dressing, grooming, mealtime, etc., easier with our skilled and respectful support team. Just let us know which part of your daily routine you would like to support. We will check your NDIS plan and arrange the services accordingly." },
-  { title: "NDIS Home Care and Cleaning Services in Hillside", image: "1581578731548-c64695cc6952",
+  { title: "NDIS Home Care and Cleaning Services in Hillside",
     text: "Household tasks take time and energy. Our NDIS home care service and cleaning services in Hillside cover all the household tasks like laundry, cleaning, tidying, meal preparation, and many more, so you can stay comfortably in your routine and stay on track with the help of an NDIS plan." },
-  { title: "Community Nursing Care NDIS in Hillside", image: "1576091160399-112ba8d25d1d",
+  { title: "Community Nursing Care NDIS in Hillside",
     text: "If you are looking for community nursing care services, we are one of the nurse-led NDIS providers. Our service is led by experienced nurses who combine disability support with professional clinical care. During consultation, our team confirms which nursing or healthcare services are available on your plan and serves accordingly." },
-  { title: "NDIS Capacity Building in Hillside", image: "1573497620053-ea5300f94f21",
+  { title: "NDIS Capacity Building in Hillside",
     text: "Capacity building services designed to help NDIS participants work on their skills and achieve long-term goals. Depending on your NDIS plan and needs, we support skill development, therapy support, physio training, and more. We will help you to do more for yourself over time and get greater confidence with every day task." },
-  { title: "NDIS Support Coordination in Hillside", image: "1521791136064-7986c2920216",
+  { title: "NDIS Support Coordination in Hillside",
     text: "The NDIS plan should work for you, not confuse you. If you're confused about your NDIS plan and their service and funding, we provide NDIS support coordination services in which our executive will help you to understand your plan, connect the right support and guide you how to use your funding with confidence." },
 ];
 
@@ -64,7 +64,7 @@ export default function HillsidePage() {
             </div>
           </div>
           <div className="ms-arch">
-            <img src={img("1559839734-2b71ea197ec2", 900)} alt="Registered nurse ready to support NDIS participants" />
+            <img src={`${IMG}/NDIS Providers in Hillside - EverCare Community Support.webp`} alt="Registered nurse ready to support NDIS participants" />
           </div>
         </div>
       </section>
@@ -84,7 +84,7 @@ export default function HillsidePage() {
           <p style={center}>At Evercare Community Support, we understand that every NDIS plan is different; so is every support. Here is the comprehensive NDIS services we provide to Hillside’s NDIS participants.</p>
           {services.map((s) => (
             <article className="ms-service" key={s.title}>
-              <img src={img(s.image)} alt={s.title} loading="lazy" />
+              <img src={`${IMG}/${s.title}.webp`} alt={s.title} loading="lazy" />
               <div><h3>{s.title}</h3><p>{s.text}</p></div>
             </article>
           ))}
