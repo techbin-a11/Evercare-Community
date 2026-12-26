@@ -8,21 +8,21 @@ export const metadata: Metadata = {
     "EverCare provides nurse-led NDIS support in Melton South, including personal care, community nursing, home assistance and capacity-building services.",
 };
 
-const img = (id: string, w = 800) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+// Image file names match the service titles
+const IMG = "/images/evercarecommunity-au-ndis-providers-melton-south";
 
 const services = [
-  { title: "NDIS Personal Care Services", image: "1576765608535-5f04d1e3f289",
+  { title: "NDIS Personal Care Services",
     text: "Our NDIS personal care services in Melton South support you with everyday routines like showering, dressing, grooming, toileting, mealtime, mobility, etc. Our nurses deliver these services with dignity and respect. Your health and comfort, our first priority." },
-  { title: "NDIS Home Care and Cleaning Services", image: "1581578731548-c64695cc6952",
+  { title: "NDIS Home Care and Cleaning Services",
     text: "To live well at home, you need reliable help. Our NDIS home care services in Melton South ensure your home stays clean and safe for your health and well-being. They cover cleaning, laundry, tidying, and basic home routines like preparing food, so your home remains a place of independence and choice." },
-  { title: "NDIS Community Nursing Care", image: "1576091160399-112ba8d25d1d",
+  { title: "NDIS Community Nursing Care",
     text: "Our community nursing care NDIS Melton South service is led by registered nurses who provide reliable support to people with disabilities, delivering both disability and clinical care. They assess your needs, plan your care, and guide you every step of the way — so you receive the safest, most consistent care possible." },
-  { title: "NDIS Capacity Building", image: "1573497620053-ea5300f94f21",
+  { title: "NDIS Capacity Building",
     text: "Our NDIS capacity building Melton South services are focused on making you independent and confident. We cover skill development, therapy support, physio training, and more. With the right training and practical support, we help you build confidence and create a more independent life." },
-  { title: "NDIS Support Coordination", image: "1521791136064-7986c2920216",
+  { title: "NDIS Support Coordination",
     text: "Understanding your NDIS plan can feel complicated. Our NDIS support coordination Melton South service makes it easy for you. We help you understand your plan, find the right providers, set up your supports, and use your funding with confidence. From plan review to provider connection, we simplify every step so you can focus on your goals." },
-  { title: "Social and Community Activities", image: "1529156069898-49953e39b3ac",
+  { title: "Social and Community Activities",
     text: "If you want support to attend social activities, build friendships, and take part in the Melton South community, we can help. We will be with you and guide you every step of the way. From local events to recreational programs, we help you stay connected and live life to the fullest. Our team supports you to build confidence." },
 ];
 
@@ -79,8 +79,7 @@ export default function MeltonSouthPage() {
             <Actions />
           </div>
           <div className="ms-arch">
-            <img src={img("1559839734-2b71ea197ec2", 900)} alt="Registered nurse ready to support NDIS participants" />
-            
+            <img src={`${IMG}/NDIS Provider in Melton South – Personalised Disability Support.webp`} alt="Registered nurse ready to support NDIS participants" />
           </div>
         </div>
       </section>
@@ -105,7 +104,7 @@ export default function MeltonSouthPage() {
           <p className="ms-lead">At EverCare, we provide a wide range of NDIS support so you can get what you need from a provider. However, your NDIS plan and your goals will decide which support we can deliver to you. Here are the services we have available:</p>
           {services.map((s) => (
             <article className="ms-service" key={s.title}>
-              <img src={img(s.image)} alt={s.title} loading="lazy" />
+              <img src={`${IMG}/${s.title}.webp`} alt={s.title} loading="lazy" />
               <div><h3>{s.title}</h3><p>{s.text}</p></div>
             </article>
           ))}
@@ -113,9 +112,9 @@ export default function MeltonSouthPage() {
       </section>
 
       <section className="ms-section">
-        <div className="ms-wrap"  >
-          <h2 style={{ textAlign: "center" }} >What Makes Us One of the Best NDIS Providers in Melton South?</h2>
-          <p  style={{ textAlign: "center" }} className="ms-lead">Looking for the best NDIS provider Melton South? Here's why participants and families choose EverCare-</p>
+        <div className="ms-wrap">
+          <h2 style={{ textAlign: "center" }}>What Makes Us One of the Best NDIS Providers in Melton South?</h2>
+          <p style={{ textAlign: "center" }} className="ms-lead">Looking for the best NDIS provider Melton South? Here&apos;s why participants and families choose EverCare-</p>
           <div className="ms-reasons">
             {reasons.map(([t, d]) => <div key={t}><h3>{t}</h3><p>{d}</p></div>)}
           </div>
@@ -135,8 +134,8 @@ export default function MeltonSouthPage() {
 
       <section className="ms-section">
         <div className="ms-wrap">
-          <h2 style={{ textAlign: "center" }} >Simple Steps to Access NDIS Support in Melton South</h2>
-          <p  style={{ textAlign: "center" }} className="ms-lead">We provide a very simple and straightforward process to start your NDIS services with us.</p>
+          <h2 style={{ textAlign: "center" }}>Simple Steps to Access NDIS Support in Melton South</h2>
+          <p style={{ textAlign: "center" }} className="ms-lead">We provide a very simple and straightforward process to start your NDIS services with us.</p>
           <ol className="ms-steps">
             {steps.map(([t, d]) => <li key={t}><h3>{t}</h3><p>{d}</p></li>)}
           </ol>
@@ -149,7 +148,6 @@ export default function MeltonSouthPage() {
           {faqs.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
         </div>
       </section>
-
     </div>
   );
 }
